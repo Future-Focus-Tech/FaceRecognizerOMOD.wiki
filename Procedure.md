@@ -13,10 +13,16 @@ For face recognition part we are using [Local Binary Patterns Histograms][]
 Our expectation was to create face recognition system that
 - Recognizes a person in front of the camera and returns his identifier &mdash;
  if the system is previously trained with their images.
-- informs that the person new to the system &mdash;
- if the system is *not* trained with that person's images.
+- informs that the person in front of the camera is new to the system &mdash;
+ if the system is *not* trained with that person's images previously.
 
-Out of these two we achieved first 
+Out of these two we achieved first one &mdash; recognizing the person in front of the camera.
+We tried, but left the second one because of distance returned while comparing images in not 
+satisfactory.
+
+
+
+
 For practical examples of complete flow:
 - [Face Detection and Recognition (Theory and Practice)][] 
 - [Face Recognition in Videos with OpenCV][] 
