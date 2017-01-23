@@ -1,0 +1,22 @@
+As we have used OpenCV, for face recognition OpenCV documentation will be helpful.
+
+Sub tasks:
+- [Face Detection][]
+- [Face Recognition][]
+
+For face detection part we are using Haar Cascades, for more information: [Face Detection using Haar Cascades]
+
+For face recognition part we are using [Local Binary Patterns Histograms][]
+
+
+For practical examples of complete flow:
+- [Face Detection and Recognition (Theory and Practice)][] 
+- [Face Recognition in Videos with OpenCV][] 
+
+will be helpful.
+
+[Local Binary Patterns Histograms]: http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html#local-binary-patterns-histograms
+[Face Recognition]: http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html#face-recognition-with-opencv
+[Face Detection using Haar Cascades]: http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html
+[Face Detection and Recognition (Theory and Practice)]: http://eyalarubas.com/face-detection-and-recognition.html
+[Face Recognition in Videos with OpenCV]: http://docs.opencv.org/3.0-beta/modules/face/doc/facerec/tutorial/facerec_video_recognition.html
