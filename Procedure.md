@@ -9,6 +9,14 @@ For face detection part we are using Haar Cascades, for more information: [Face 
 For face recognition part we are using [Local Binary Patterns Histograms][]
 
 
+
+Our expectation was to create face recognition system that
+- Recognizes a person in front of the camera and returns his identifier &mdash;
+ if the system is previously trained with their images.
+- informs that the person new to the system &mdash;
+ if the system is *not* trained with that person's images.
+
+Out of these two we achieved first 
 For practical examples of complete flow:
 - [Face Detection and Recognition (Theory and Practice)][] 
 - [Face Recognition in Videos with OpenCV][] 
