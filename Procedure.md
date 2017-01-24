@@ -20,7 +20,12 @@ Out of these two we achieved first one &mdash; recognizing the person in front o
 We tried, but left the second one because of distance returned while comparing images in not 
 satisfactory.
 
+Our initial expectation was to get the *list of closest images* to queried image and disply them. But 
+OpenCV's Face Recognizer's predict method is returning only one closest image.
 
+We can also get distance(confidence) between the queried image and returned closest match's 
+identifier. We can set the *threshold* distance to ignore results &mdash; having greater distance 
+than *threshold*.
 
 
 For practical examples of complete flow:
