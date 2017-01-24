@@ -20,12 +20,18 @@ Out of these two we achieved first one &mdash; recognizing the person in front o
 We tried, but left the second one because of distance returned while comparing images in not 
 satisfactory.
 
-Our initial expectation was to get the *list of closest images* to queried image and disply them. But 
+Our initial expectation was to get the *list of closest images* to queried image and display them. But 
 OpenCV's Face Recognizer's predict method is returning only one closest image.
 
 We can also get distance(confidence) between the queried image and returned closest match's 
 identifier. We can set the *threshold* distance to ignore results &mdash; having greater distance 
 than *threshold*.
+
+We tried deciding on a *threshold* value in order to achieve the **second** goal. But in our 
+observation the distance values of `True Positives` and `False Positives` is quiet close. So we are 
+not able to decide on a *threshold*.
+
+We used [Yale Face Database][] to observe the *distance* values.
 
 
 For practical examples of complete flow:
@@ -39,3 +45,4 @@ will be helpful.
 [Face Detection using Haar Cascades]: http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html
 [Face Detection and Recognition (Theory and Practice)]: http://eyalarubas.com/face-detection-and-recognition.html
 [Face Recognition in Videos with OpenCV]: http://docs.opencv.org/3.0-beta/modules/face/doc/facerec/tutorial/facerec_video_recognition.html
+[Yale Face Database]: http://vision.ucsd.edu/content/yale-face-database
