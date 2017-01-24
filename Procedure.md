@@ -33,6 +33,8 @@ unable to decide on a *threshold*.
 
 We used [Yale Face Database][] to observe the *distance* values.
 
+Then we wanted to get the internal model data &mdash; histograms, to understand how the distance values 
+are  generated and to see whether we can achieve our **second** goal by some other means.
 
 For practical examples of complete flow:
 - [Face Detection and Recognition (Theory and Practice)][] 
