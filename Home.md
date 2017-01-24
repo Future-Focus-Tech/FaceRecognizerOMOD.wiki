@@ -23,6 +23,7 @@ For now we have implemented two methods on server-side.
 
 We are using OpenCV functionality in Java using JavaCPP.
 
+The artifact will be a `.omd` file. You will beed OpenMRS to load and execute it.
 
 #[Client-side codebase][]
 
