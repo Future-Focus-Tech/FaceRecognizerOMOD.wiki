@@ -4,7 +4,8 @@ Sub tasks:
 - [Face Detection][Face Detection using Haar Cascades]
 - [Face Recognition][]
 
-For face detection part we are using Haar Cascades, for more information: [Face Detection using Haar Cascades]
+For face detection part we are using Haar Cascades, for more information: [Face Detection using Haar Cascades]. 
+And this is handled at [*client-side*][Client-side codebase] part of the application.
 
 For face recognition part we are using [Local Binary Patterns Histograms][]
 
@@ -26,7 +27,7 @@ satisfactory. [This question][Question] helps to better understand our problem.
 Our initial expectation was to get the *list of closest images* to queried image and display 
 them. But OpenCV's Face Recognizer's predict method is returning only one closest image.
 
-We can also get distance(confidence) between the queried image and returned closest match 
+We can also get distance([confidence][]) between the queried image and returned closest match 
 image. We can set the *threshold* distance to ignore those results with &mdash; greater 
 distance than *threshold*.
 
@@ -54,3 +55,6 @@ will be helpful.
 [Yale Face Database]: http://vision.ucsd.edu/content/yale-face-database
 [Bahmni]: http://www.bahmni.org/
 [Question]: http://answers.opencv.org/question/102520/help-face-recognition-using-lbp-confused-with-unknown-faces/
+
+[Client-side codebase]: https://github.com/Future-Focus-Tech/FaceRecognitionClient
+[confidence]: http://answers.opencv.org/question/12036/confidence-value-and-threshold-in-opencv/
