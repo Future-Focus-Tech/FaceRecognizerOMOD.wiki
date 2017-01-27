@@ -3,7 +3,7 @@ Welcome to the FaceRecognizerOMOD wiki!
 
 #Aim
 This project's aim is to provide functionality of face recognition as an [OpenMRS][] module.
-Identifying patients using face recognition to consistently using their medical records.
+Identifying patients using face recognition to consistently use their medical records.
 One of other aim is to digitize the patient information. It will be useful for projects related health.
 For more information [Imagining Patient Experiences with Face Recognition, IoT and OCR][]
 
