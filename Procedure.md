@@ -1,33 +1,34 @@
-As we have used OpenCV, for face recognition OpenCV documentation will be helpful.
+As we have used OpenCV, going through OpenCV documentation will be helpful.
 
-Sub tasks:
+The sub tasks in this project are:
 - [Face Detection][Face Detection using Haar Cascades]
 - [Face Recognition][]
 
-For face detection part we are using Haar Cascades, for more information: [Face Detection using Haar Cascades]. 
+### Face Detection
+For face detection part we are using Haar Cascades, for more information: [Face Detection using Haar Cascades][]. 
 And this is handled at [*client-side*][Client-side codebase] part of the application.
 
+### Face Recognition
 For face recognition part we are using [Local Binary Patterns Histograms][]
-
 
 Initially, we wanted this system to be a feature in [Bahmni][]. So,our expectation was to 
 create face recognition system that
-- Recognizes a person in front of the camera and returns his identifier &mdash;
+- Recognizes a person in front of the camera and returns associated identifier &mdash;
  if the system is previously trained with their images. So that we can open that particular 
  patient's records.
 - informs that the person in front of the camera is new to the system &mdash;
  if the system is *not* trained with that person's images previously. So that we can create 
  a new account for that patient.
 
-Out of these two we achieved first one &mdash; recognizing the person in front of the camera.
+Out of these two we achieved first one &mdash; recognizing the person in front of the camera 
+and returning the identifier associated. Our initial expectation was to get the 
+*list of closest images* to the queried image and display them. But OpenCV's 
+Face Recognizer's predict method is returning only one closest image.
+
 We tried, but left the second one because of distance returned while comparing images in not 
 satisfactory. [This question][Question] helps to better understand our problem.
 
-
-Our initial expectation was to get the *list of closest images* to queried image and display 
-them. But OpenCV's Face Recognizer's predict method is returning only one closest image.
-
-We can also get distance([confidence][]) between the queried image and returned closest match 
+We can also get distance([confidence][]) between the queried image and the returned closest match 
 image. We can set the *threshold* distance to ignore those results with &mdash; greater 
 distance than *threshold*.
 
