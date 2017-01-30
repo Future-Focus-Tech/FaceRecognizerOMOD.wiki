@@ -48,6 +48,13 @@ For practical examples of complete flow:
 
 will be helpful.
 
+---
+Questions that can help:
+
+- [Face Recognition using LBP confused with unknown Faces](http://answers.opencv.org/question/102520/help-face-recognition-using-lbp-confused-with-unknown-faces/)
+- [Better results in face recognition](http://answers.opencv.org/question/74242/how-to-get-better-results-with-opencv-face-recognition/)
+- [Java implementataion of face rec](http://answers.opencv.org/question/64655/java-implementation-of-face-recognition-using-opencv/)
+
 [Local Binary Patterns Histograms]: http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html#local-binary-patterns-histograms
 [Face Recognition]: http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html#face-recognition-with-opencv
 [Face Detection using Haar Cascades]: http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html
