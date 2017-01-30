@@ -33,7 +33,7 @@ The artifact will be a `.omd` file. You will need [OpenMRS][] to load and execut
 
 [JavaCPP]: https://github.com/bytedeco/javacpp
 [OpenMRS]: http://openmrs.org/
-[Bahmni]: www.bahmni.org/
-[OpenCV]: opencv.org/
+[Bahmni]: http://www.bahmni.org/
+[OpenCV]: http://opencv.org/
 [Imagining Patient Experiences with Face Recognition, IoT and OCR]: https://www.thoughtworks.com/insights/blog/imagining-better-patient-experience-face-recognition-iot-and-ocr
 [Client-side codebase]: https://github.com/Future-Focus-Tech/FaceRecognitionClient
